@@ -53,7 +53,8 @@ Alles geht wie zu Hause: Einstellungen, Laufschrift (Anzeige → Eigener Text �
 - FRITZ!Box 5630, congstar-Glasfaser mit öffentlicher IPv4 (wechselt) + IPv6 → VPN geht auch aus reinen IPv4-Netzen.
 - Heimnetz auf **192.168.179.0/24** umgestellt (Box `192.168.179.1`), weil das Netz beim Nutzer zu Hause auch `192.168.178.x` ist.
 - MyFRITZ! aktiv; Adresse und Port nur in `private/` (öffentliches Repo!).
-- Zugänge: „Jannik Laptop“ (`192.168.179.201`, Konfiguration in `private/Maja-Wordclock.conf`, ohne `0.0.0.0/0`). iPhone-Zugang neu anlegen (alter gelöscht).
+- Zugänge: „Jannik Laptop“ (`192.168.179.201`, Konfiguration in `private/Maja-Wordclock.conf`, ohne `0.0.0.0/0`) und „Jannik iPhone“ (`192.168.179.203`, per LTE getestet). Alter Zugang „Jannik Wordclock“ gelöscht.
+- Laptop (Windows): WireGuard-App → „Tunnel aus Datei importieren“ (einmalig, Adminrechte) → dann per „Aktivieren“/„Deaktivieren“ in der App oder über das WireGuard-Symbol im Infobereich. Nicht im WLAN von Maja einschalten.
 - Die FRITZ!Box selbst ist über das VPN unter `http://192.168.179.1` erreichbar (Anmeldung mit eigenem Benutzer). Kein HTTPS-Internetzugriff.
 - Neue Zugänge verlangen einen Tastendruck an der Box → Maja anrufen, oder 2FA-App einrichten (System → FRITZ!Box-Benutzer → Anmeldung).
 
