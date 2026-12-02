@@ -48,6 +48,15 @@ Mit eingeschaltetem VPN im Browser:
 
 Alles geht wie zu Hause: Einstellungen, Laufschrift (Anzeige → Eigener Text → Laufschrift), Live-3D-Ansicht. Danach VPN wieder ausschalten.
 
+## Stand bei Maja (02.12.2026)
+
+- FRITZ!Box 5630, congstar-Glasfaser mit öffentlicher IPv4 (wechselt) + IPv6 → VPN geht auch aus reinen IPv4-Netzen.
+- Heimnetz auf **192.168.179.0/24** umgestellt (Box `192.168.179.1`), weil das Netz beim Nutzer zu Hause auch `192.168.178.x` ist.
+- MyFRITZ! aktiv; Adresse und Port nur in `private/` (öffentliches Repo!).
+- Zugänge: „Jannik Laptop“ (`192.168.179.201`, Konfiguration in `private/Maja-Wordclock.conf`, ohne `0.0.0.0/0`). iPhone-Zugang neu anlegen (alter gelöscht).
+- Die FRITZ!Box selbst ist über das VPN unter `http://192.168.179.1` erreichbar (Anmeldung mit eigenem Benutzer). Kein HTTPS-Internetzugriff.
+- Neue Zugänge verlangen einen Tastendruck an der Box → Maja anrufen, oder 2FA-App einrichten (System → FRITZ!Box-Benutzer → Anmeldung).
+
 ## Hinweise
 
 - **Adressbereich:** Hat dein eigenes WLAN zu Hause denselben Bereich wie Majas Box (beide `192.168.178.x`, FRITZ!Box-Standard), kommt das Handy über VPN aus deinem WLAN nicht an die Uhr – es sucht 192.168.178.43 dann bei dir. Abhilfe: VPN per Mobilfunk nutzen (WLAN aus), oder in einer der beiden Boxen den Bereich ändern (Heimnetz → Netzwerk → Netzwerkeinstellungen → IPv4-Einstellungen, z. B. 192.168.179.1). Ändert man Majas Box, bekommt die Uhr eine neue IP.
